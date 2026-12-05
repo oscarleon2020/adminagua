@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin · Sellos de agua</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css"><script defer src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script></head>
+<body><div class="waves"></div><div class="wrap">
+<div id="login" class="card stack" style="max-width:400px;margin:12vh auto"><h1><i data-lucide="droplets" class="ic"></i> Panel de sellos</h1><p class="s">Acceso exclusivo de administración.</p>
+<input id="le" type="email" placeholder="Correo" autocomplete="username"><input id="lp" type="password" placeholder="Contraseña" autocomplete="current-password"><div class="err" id="lerr"></div><button id="lb">Entrar</button><button class="g" id="lsetup" style="font-size:13px;padding:9px">Primera vez: crear cuenta de administradora</button></div>
+<div id="app" class="hide">
+<div class="row" style="justify-content:space-between"><div><h1>Recargas de botellón</h1><p class="s">Programa de fidelidad</p></div>
+<div class="row"><button id="bNew"><i data-lucide="user-plus" class="ic"></i> Nuevo cliente</button><button class="g" id="out" aria-label="Salir"><i data-lucide="log-out" class="ic"></i></button></div></div>
+<div class="stats"><div class="card stat"><b id="s1">0</b><span>Clientes</span></div><div class="card stat"><b id="s2">0</b><span>Sellos otorgados</span></div><div class="card stat"><b id="s3">0</b><span>Con recompensa disponible</span></div>
+<div class="card stat"><span>Sellos para la recompensa</span><div class="row" style="margin-top:8px;flex-wrap:nowrap"><input id="goal" type="number" min="1" max="50"><button class="g" id="gb">Guardar</button></div></div></div>
+<div class="grid"><div class="card"><h2>Clientes</h2><input id="q" placeholder="Buscar por nombre o correo" style="margin-top:12px"><div class="list" id="list"></div></div>
+<div class="card" id="det"><p class="s">Selecciona o crea un cliente.</p></div></div>
+<div class="card" style="margin-top:18px"><h2>Actividad reciente</h2><div class="act" id="act"></div></div></div></div>
+<dialog id="dNew"><form method="dialog" id="fNew"><h2>Nuevo cliente</h2><input id="nn" placeholder="Nombre"><input id="nl" placeholder="Apellido"><input id="nc" placeholder="Correo o identificador (teléfono)"><input id="np" type="text" placeholder="Contraseña inicial (mín. 6)"><div class="err" id="nerr"></div>
+<div class="row"><button type="button" class="g" id="nx">Cancelar</button><button type="button" id="ns">Crear cliente</button></div></form></dialog>
+<dialog id="dConf"><form method="dialog"><h2 id="ct"></h2><div class="row"><button value="cancel" class="g">Cancelar</button><button value="ok">Confirmar</button></div></form></dialog>
+<script type="module" src="admin.js"></script></body></html>
